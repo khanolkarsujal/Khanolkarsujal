@@ -170,7 +170,8 @@ Letterlock helps people write letters about sensitive situations, such as a with
 
 <div align="center">
 
-<img width="90%" src="assets/stats.svg" alt="GitHub stats for khanolkarsujal"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=khanolkarsujal&show_icons=true&hide_border=true&bg_color=0b0b0d&title_color=5B8CFF&icon_color=0A57FF&text_color=cfe0ff&ring_color=0A57FF" alt="GitHub stats for khanolkarsujal"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khanolkarsujal&layout=compact&hide_border=true&bg_color=0b0b0d&title_color=5B8CFF&text_color=cfe0ff" alt="Top languages for khanolkarsujal"/>
 
 <br/><br/>
 
