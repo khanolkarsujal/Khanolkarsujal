@@ -1,16 +1,16 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0d,50:0b1f66,100:0A57FF&height=230&section=header&text=Sujal%20Khanolkar&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Founder%20%E2%80%A2%20Indie%20Hacker&descAlignY=58&descSize=20&descColor=cfe0ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0d,50:0b1f66,100:0A57FF&height=230&section=header&text=Sujal%20Khanolkar&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Python%20Full%20Stack%20Developer&descAlignY=58&descSize=20&descColor=cfe0ff"/>
 
 <div align="center">
 
 <a href="https://www.youtube.com/@SujalkhanolkarBuilds">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1200&color=5B8CFF&center=true&vCenter=true&width=700&lines=Building+apps+and+products+from+scratch;Shipping+in+public+one+build+at+a+time;Live+demos.+Honest+updates.;Privacy-first+AI+with+Letterlock" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1200&color=5B8CFF&center=true&vCenter=true&width=700&lines=Building+SaaS+tools+and+AI+products+from+scratch;Shipping+in+public+one+build+at+a+time;Live+demos.+Honest+updates.;Privacy-first+AI+with+Letterlock" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-![Developer](https://img.shields.io/badge/Developer-0A57FF?style=for-the-badge)
-![Founder](https://img.shields.io/badge/Founder-1D4ED8?style=for-the-badge)
-![Indie Hacker](https://img.shields.io/badge/Indie%20Hacker-0b1f66?style=for-the-badge)
+![Founder](https://img.shields.io/badge/Founder-0A57FF?style=for-the-badge)
+![AI Engineer](https://img.shields.io/badge/AI%20Engineer-1D4ED8?style=for-the-badge)
+![Python Full Stack](https://img.shields.io/badge/Python%20Full%20Stack-0b1f66?style=for-the-badge)
 
 <br/>
 
@@ -31,12 +31,12 @@
 
 ## Hi, I'm Sujal
 
-I build new apps and products from scratch and document the whole journey on YouTube: real progress, live demos, and honest updates on what it takes to build things from zero.
+I'm a founder, AI engineer and Python full stack developer. I build SaaS tools and AI products from scratch and document the whole journey on YouTube: real progress, live demos, and honest updates on what it takes to build things from zero.
 
 ```yaml
 name:       Sujal Khanolkar
-identity:   Developer · Founder · Indie Hacker
-building:   Apps and products from scratch
+identity:   Founder · AI Engineer · Python Full Stack Developer
+building:   SaaS tools and AI products from scratch
 channel:    Sujal Khanolkar Builds Products
 approach:   Build in public, ship early, learn out loud
 ```
@@ -51,9 +51,8 @@ approach:   Build in public, ship early, learn out loud
 
 | What | Why |
 |:--|:--|
-| New apps and products, built from scratch | Learn by shipping real things |
+| SaaS tools and AI products, built from scratch | Learn by shipping real things |
 | Live demos and build updates on YouTube | Show the honest process |
-| [your current project] | [why it matters to you] |
 
 </div>
 
